@@ -1,6 +1,6 @@
-#Moneyeye
+# Moneyeye
 
-Study about Test Driven Development, Scrum, Software Portability, Money & Finance functions.
+_Study about Test Driven Development, Scrum, Software Portability, Money & Finance functions._
 
 - Autoconf
 - TDD
