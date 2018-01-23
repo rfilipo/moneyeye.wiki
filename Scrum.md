@@ -4,4 +4,10 @@ Scrum is an iterative and incremental **agile software development framework** f
 
 <p><a href="https://commons.wikimedia.org/wiki/File:Scrum_process.svg#/media/File:Scrum_process.svg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Scrum_process.svg/1200px-Scrum_process.svg.png" alt="Scrum process.svg"></a><br>By <a href="//commons.wikimedia.org/w/index.php?title=User:Lakeworks&amp;action=edit&amp;redlink=1" class="new" title="User:Lakeworks (page does not exist)">Lakeworks</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=3526338">Link</a></p>
 
+
+***
+
+
 A key principle of Scrum is the dual recognition that customers will change their minds about what they want or need (often called **requirements volatility**) and that there will be unpredictable challenges—for which a predictive or planned approach is not suited. As such, Scrum adopts an evidence-based empirical approach—accepting that the problem cannot be fully understood or defined up front, and instead focusing on how to maximize the team's ability to deliver quickly, to respond to emerging requirements, and to adapt to evolving technologies and changes in market conditions.
+
+<p><a href="https://commons.wikimedia.org/wiki/File:Scrum_Framework.png#/media/File:Scrum_Framework.png"><img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Scrum_Framework.png" alt="Scrum Framework.png"></a><br>By <a href="//commons.wikimedia.org/w/index.php?title=User:Dr_ian_mitchell&amp;action=edit&amp;redlink=1" class="new" title="User:Dr ian mitchell (page does not exist)">Dr ian mitchell</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=44894952">Link</a></p>
