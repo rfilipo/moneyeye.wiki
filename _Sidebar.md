@@ -1,0 +1,4 @@
+- Scrum
+- Autotools
+- C++
+- Software architecture
