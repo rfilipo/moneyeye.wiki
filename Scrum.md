@@ -21,7 +21,7 @@ Specific tactics for using the Scrum framework vary and are described elsewhere.
 
 ***
 
-## Using Github as a simple but powerful agile work environment.
+## Using Github as the agile work environment.
 
 - Sprints as milestones
     - Stories as issues 
