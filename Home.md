@@ -6,3 +6,5 @@ _Study about Test Driven Development, Scrum, Software Portability, Money & Finan
 - Autoconf
 - TDD- C++ cooking
 - Development Tools
+
+- Create new Story: https://github.com/rfilipo/moneyeye/issues/new?labels=story&template=templates/story_template.md&title=I+want+<a goal>
