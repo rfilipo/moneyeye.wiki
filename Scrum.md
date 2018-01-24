@@ -17,16 +17,20 @@ The rules of Scrum bind together the roles, events, and artifacts, governing the
 Specific tactics for using the Scrum framework vary and are described elsewhere.
 
 * Read the Scrum Guide: https://www.scrumalliance.org/why-scrum/scrum-guide
-
+* More details about Stories and Epics: https://www.scrumalliance.org/community/articles/2014/march/stories-versus-themes-versus-epics
 
 ***
 
 ## Using Github as a simple but powerful agile work environment.
 
-- Backlog as issues
 - Sprints as milestones
+    - Stories as issues 
+    - Product backlog as issues
+    - Sprint backlog as issues under milestones
+- Epics
 - Measurements and Metadata as labels
 - Begin reading: https://github.com/jvandemo/github-scrum-workflow
+- Also, using ZenHub: https://medium.com/@ZenHub/how-to-use-github-for-agile-project-management-2c5b0ec1dad6
 
 
 ***
