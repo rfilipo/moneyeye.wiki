@@ -1,4 +1,5 @@
+- Autoconf
+- TDD
 - Scrum
-- Autotools
-- C++
-- Software architecture
+- C++ cooking
+- Development Tools
