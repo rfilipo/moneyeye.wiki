@@ -16,6 +16,7 @@ The rules of Scrum bind together the roles, events, and artifacts, governing the
 
 Specific tactics for using the Scrum framework vary and are described elsewhere.
 
+* Glossary: https://www.scrum.org/scrum-glossary
 * Read the Scrum Guide: https://www.scrumalliance.org/why-scrum/scrum-guide
 * More details about Stories and Epics: https://www.scrumalliance.org/community/articles/2014/march/stories-versus-themes-versus-epics
 
