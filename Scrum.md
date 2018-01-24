@@ -16,14 +16,17 @@ The rules of Scrum bind together the roles, events, and artifacts, governing the
 
 Specific tactics for using the Scrum framework vary and are described elsewhere.
 
+* Read the Scrum Guide: https://www.scrumalliance.org/why-scrum/scrum-guide
+
+
 ***
 
 ## Using Github as a simple but powerful agile work environment.
 
-- Begin reading: https://github.com/jvandemo/github-scrum-workflow
 - Backlog as issues
 - Sprints as milestones
 - Measurements and Metadata as labels
+- Begin reading: https://github.com/jvandemo/github-scrum-workflow
 
 
 ***
