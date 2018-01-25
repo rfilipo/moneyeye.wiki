@@ -15,6 +15,3 @@ _Study about Test Driven Development, Scrum, Software Portability, Money & Finan
 
 ***
 
-## People:
-
-<iframe src="https://githubbadge.appspot.com/rfilipo" style="border: 0;height: 142px;width: 200px;overflow: hidden;" frameBorder="0"></iframe>
