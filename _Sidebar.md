@@ -3,4 +3,5 @@
 ### - Autoconf
 ### - TDD
 ### - C++ cooking
+### - Finance Numerical Recipes
 ### - Development Tools
