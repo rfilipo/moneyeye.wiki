@@ -4,7 +4,8 @@ _Study about Test Driven Development, Scrum, Software Portability, Money & Finan
 
 - [Scrum](https://github.com/rfilipo/moneyeye/wiki/Scrum)
 - Autoconf
-- TDD- C++ cooking
+- TDD
+- C++ cooking
 - Development Tools
 
 ***
